@@ -7,7 +7,7 @@ I'm a software engineer, solution & enterprise architect based in Solingen, Germ
 - Working professionally as a software, solution & enterprise architect engineer since 1986
 - Developing with Java since JDK 1.4
 - Member of the [@nalukit](https://github.com/nalukit) team
-- creator of the [nalu](https://github.com/nalkit/nalu) project 
+- creator of the [malio](https://github.com/nalkit/malio), [nalu](https://github.com/nalkit/nalu),[paniolo](https://github.com/nalkit/paniolo) and [pololei](https://github.com/nalkit/pololei) project 
 - Loving great UX and architecture
 
 <picture>
