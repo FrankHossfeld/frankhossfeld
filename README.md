@@ -8,7 +8,7 @@ I'm a software engineer, solution & enterprise architect based in Solingen, Germ
 - Developing with Java since JDK 1.4
 - Member of the [@nalukit](https://github.com/nalukit) team
 - creator of the [malio](https://github.com/nalkit/malio), [nalu](https://github.com/nalkit/nalu), [paniolo](https://github.com/nalkit/paniolo) and [pololei](https://github.com/nalkit/pololei) project 
-- Loving great UX and architecture
+- Loving great Open Source, UX and architecture
 
 <picture>
   <source 
